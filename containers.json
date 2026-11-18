@@ -2,76 +2,91 @@
   "msstitch": {
     "version": "3.19",
     "singularity": "https://depot.galaxyproject.org/singularity/msstitch:3.19--pyhdfd78af_0",
+    "apptainer": "https://depot.galaxyproject.org/singularity/msstitch:3.19--pyhdfd78af_0",
     "docker": "quay.io/biocontainers/msstitch:3.19--pyhdfd78af_0"
   },
   "python": {
     "version": "3.12",
     "docker": "python:3.12",
-    "singularity": "docker://python:3.12"
+    "singularity": "docker://python:3.12",
+    "apptainer": "docker://python:3.12"
   },
   "proteowizard": {
       "version": "3.0.25292",
       "docker": "quay.io/biocontainers/proteowizard:3_0_25292_c9a6a18--h9948957_0",
-      "singularity": "https://depot.galaxyproject.org/singularity/proteowizard%3A3_0_25292_c9a6a18--h9948957_0"
+      "singularity": "https://depot.galaxyproject.org/singularity/proteowizard%3A3_0_25292_c9a6a18--h9948957_0",
+      "apptainer": "https://depot.galaxyproject.org/singularity/proteowizard%3A3_0_25292_c9a6a18--h9948957_0"
   },
   "openms": {
       "version": "3.3.0",
       "docker": "quay.io/biocontainers/openms:3.3.0--h0656172_8",
-      "singularity": "https://depot.galaxyproject.org/singularity/openms:3.3.0--h0656172_8"
+      "singularity": "https://depot.galaxyproject.org/singularity/openms:3.3.0--h0656172_8",
+      "apptainer": "https://depot.galaxyproject.org/singularity/openms:3.3.0--h0656172_8"
   },
   "dinosaur": {
       "version": "1.2.0",
       "docker": "ghcr.io/lehtiolab/ddamsproteomics:3.0",
-      "singularity": "docker://ghcr.io/lehtiolab/ddamsproteomics:3.0"
+      "singularity": "docker://ghcr.io/lehtiolab/ddamsproteomics:3.0",
+      "apptainer": "docker://ghcr.io/lehtiolab/ddamsproteomics:3.0"
   },
   "hardklor": {
       "version": "2.3.2",
       "docker": "quay.io/biocontainers/hardklor:2.3.2--he1b5a44_0",
-      "singularity": "https://depot.galaxyproject.org/singularity/hardklor:2.3.2--he1b5a44_0"
+      "singularity": "https://depot.galaxyproject.org/singularity/hardklor:2.3.2--he1b5a44_0",
+      "apptainer": "https://depot.galaxyproject.org/singularity/hardklor:2.3.2--he1b5a44_0"
   },
   "kronik": {
       "version": "2.20",
       "docker": "quay.io/biocontainers/kronik:2.20--h4ac6f70_6",
-      "singularity": "https://depot.galaxyproject.org/singularity/kronik:2.20--h4ac6f70_6"
+      "singularity": "https://depot.galaxyproject.org/singularity/kronik:2.20--h4ac6f70_6",
+      "apptainer": "https://depot.galaxyproject.org/singularity/kronik:2.20--h4ac6f70_6"
   },
   "sqlite": {
       "version": "3.33.0",
       "docker": "quay.io/biocontainers/sqlite:3.33.0",
-      "singularity": "https://depot.galaxyproject.org/singularity/sqlite:3.33.0"
+      "singularity": "https://depot.galaxyproject.org/singularity/sqlite:3.33.0",
+      "apptainer": "https://depot.galaxyproject.org/singularity/sqlite:3.33.0"
   },
   "deqms": {
       "version": "1.18.0",
       "docker": "ghcr.io/lehtiolab/ddamsproteomics:3.0",
-      "singularity": "docker://ghcr.io/lehtiolab/ddamsproteomics:3.0"
+      "singularity": "docker://ghcr.io/lehtiolab/ddamsproteomics:3.0",
+      "apptainer": "docker://ghcr.io/lehtiolab/ddamsproteomics:3.0"
   },
   "ddamsproteomics": {
       "version": "3.0",
       "docker": "ghcr.io/lehtiolab/ddamsproteomics:3.0",
-      "singularity": "docker://ghcr.io/lehtiolab/ddamsproteomics:3.0"
+      "singularity": "docker://ghcr.io/lehtiolab/ddamsproteomics:3.0",
+      "apptainer": "docker://ghcr.io/lehtiolab/ddamsproteomics:3.0"
   },
   "msgfplus": {
       "version": "2024.03.26",
       "docker": "quay.io/biocontainers/msgf_plus:2024.03.26--hdfd78af_0",
-      "singularity": "https://depot.galaxyproject.org/singularity/msgf_plus:2024.03.26--hdfd78af_0"
+      "singularity": "https://depot.galaxyproject.org/singularity/msgf_plus:2024.03.26--hdfd78af_0",
+      "apptainer": "https://depot.galaxyproject.org/singularity/msgf_plus:2024.03.26--hdfd78af_0"
   },
   "jq": {
       "version": "1.5",
       "docker": "quay.io/biocontainers/jq:1.5--4",
-      "singularity": "https://depot.galaxyproject.org/singularity/jq:1.5--4"
+      "singularity": "https://depot.galaxyproject.org/singularity/jq:1.5--4",
+      "apptainer": "https://depot.galaxyproject.org/singularity/jq:1.5--4"
   },
   "sage": {
       "version": "0.14.7",
       "docker": "ghcr.io/lazear/sage:v0.14.7",
-      "singularity": "https://depot.galaxyproject.org/singularity/sage-proteomics:0.14.7--hc1c3326_2"
+      "singularity": "https://depot.galaxyproject.org/singularity/sage-proteomics:0.14.7--hc1c3326_2",
+      "apptainer": "https://depot.galaxyproject.org/singularity/sage-proteomics:0.14.7--hc1c3326_2"
   },
   "percolator": {
       "version": "3.6.5",
       "docker": "quay.io/biocontainers/percolator:3.6.5--h6351f2a_0",
-      "singularity": "https://depot.galaxyproject.org/singularity/percolator:3.6.5--h6351f2a_0"
+      "singularity": "https://depot.galaxyproject.org/singularity/percolator:3.6.5--h6351f2a_0",
+      "apptainer": "https://depot.galaxyproject.org/singularity/percolator:3.6.5--h6351f2a_0"
   },
   "luciphor2": {
       "version": "2020_04_03",
       "docker": "quay.io/biocontainers/luciphor2:2020_04_03--hdfd78af_1",
-      "singularity": "https://depot.galaxyproject.org/singularity/luciphor2:2020_04_03--hdfd78af_1"
+      "singularity": "https://depot.galaxyproject.org/singularity/luciphor2:2020_04_03--hdfd78af_1",
+      "apptainer": "https://depot.galaxyproject.org/singularity/luciphor2:2020_04_03--hdfd78af_1"
   }
 }
