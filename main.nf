@@ -343,14 +343,14 @@ process splitPSMs {
   container { params.__containers[task.tag][workflow.containerEngine] }
 
   input:
-  tuple val(td), path('psms'), val(setnames), val(remove_channels)
+  tuple val(td), path(psms), val(setnames), val(remove_channels)
 
   output:
   tuple val(td), path({listify(setnames).collect { "${it}.tsv" }}), optional: true
 
   script:
   """
-  msstitch split -i psms --splitcol bioset
+  msstitch split -i $psms --splitcol bioset
   ${td == 'target' ?
     remove_channels.collect {
       setn, chs -> chs.collect {

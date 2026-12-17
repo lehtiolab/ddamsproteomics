@@ -76,7 +76,7 @@ process PSMQC {
   container { params.__containers[task.tag][workflow.containerEngine] }
 
   input:
-  tuple path('psms'), path('filescans'), path('platescans'), val(mzmls), val(fractionation), val(has_newmzmls), val(has_oldmzmls), val(search_engine)
+  tuple path(psms), path('filescans'), path('platescans'), val(mzmls), val(fractionation), val(has_newmzmls), val(has_oldmzmls), val(search_engine)
 
   output:
   tuple path('platescans'), path('amount_psms_files'), path("psmplothtml"), path('psmtable__summary.txt'), path('psms_ids.txt'), path('miscleav.txt')
@@ -84,7 +84,7 @@ process PSMQC {
   script:
   """
   ${mzmls.collect { "echo \$'${it.join('\t')}' >> mzmls"  }.join('\n')}
-  sed '1s/\\#SpecFile/SpectraFile/' < psms > psms_clean
+  sed '1s/\\#SpecFile/SpectraFile/' < $psms > psms_clean
   qc_psms.R ${fractionation ? 'TRUE' : 'FALSE'} $search_engine
   mkdir psmplothtml
   mv *.html psmplothtml/

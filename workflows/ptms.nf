@@ -220,7 +220,7 @@ process mergePTMPeps {
   container { params.__containers[task.tag][workflow.containerEngine] }
  
   input:
-  tuple val(setnames), val(tpnormalized), path(peptides), path('ptmlup.sql'), val(do_ms1), val(do_isobaric)
+  tuple val(setnames), val(tpnormalized), path(peptides, arity: '1..*'), path('ptmlup.sql'), val(do_ms1), val(do_isobaric)
 
   output:
   path(peptable)
@@ -230,7 +230,7 @@ process mergePTMPeps {
   inmem = params.in_memory_sqlite ? '--in-memory' : ''
   """
   cat ptmlup.sql > pepptmlup.sql
-  msstitch merge -i ${listify(peptides).collect() { "$it" }.join(' ')} --setnames ${setnames.collect() { "'$it'" }.join(' ')} --dbfile pepptmlup.sql ${inmem} -o ${peptable} --no-group-annotation \
+  msstitch merge -i ${peptides.collect() { "$it" }.join(' ')} --setnames ${setnames.collect() { "'$it'" }.join(' ')} --dbfile pepptmlup.sql ${inmem} -o ${peptable} --no-group-annotation \
     --fdrcolpattern '^q-value' --pepcolpattern 'peptide PEP' --flrcolpattern 'FLR' \
     ${do_ms1 ? "--ms1quantcolpattern area" : ''} \
     ${do_isobaric ? "--isobquantcolpattern plex" : ''}
