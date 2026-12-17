@@ -643,11 +643,9 @@ workflow {
     oldmzmls = []
   }
 
-  all_setnames = (mzml_list.collect { it.setname } + oldmzml_sets).unique()
+  all_setnames = (mzml_list.collect { it.setname } + oldmzml_sets).unique().sort()
 
   // parse inputs that combine to form values or are otherwise more complex.
-  
-
   mzml_in
     // Prepare mzml files (sort, collect) for processes that need all of them
     .toList()
