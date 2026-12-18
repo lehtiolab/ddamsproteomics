@@ -98,7 +98,7 @@ process featQC {
   container { params.__containers[task.tag][workflow.containerEngine] }
 
   input:
-  tuple val(acctype), path('feats'), path(normfacs), path(peptable), path('sampletable'), val(setnames), val(has_sampletable), val(conflvl)
+  tuple val(acctype), path(feats), path(normfacs), path('__peptable'), path('sampletable'), val(setnames), val(has_sampletable), val(conflvl)
 
   output:
   tuple path(htmldir), path("${acctype}__summary.txt"), path("${acctype}__overlap")
@@ -110,7 +110,7 @@ process featQC {
   ${parse_normfactors ? "cat ${normfacs} > allnormfacs" : ''}
   # Create QC plots and put them base64 into HTML, R also creates summary.txt
   qc_protein.R --sets ${listify(setnames).collect() { "'$it'" }.join(' ')} \
-     --feattype ${acctype} --peptable $peptable \
+     --feattype ${acctype} --feats $feats --peptable __peptable \
      ${has_sampletable ? "--sampletable sampletable" : ''} \
      --conflvl $conflvl \
      ${parse_normfactors ? '--normtable allnormfacs' : ''}

@@ -10,6 +10,7 @@ library(argparse)
 parser <- ArgumentParser()
 parser$add_argument('--sets', dest='sets', type='character', nargs='+')
 parser$add_argument('--feattype', type='character')
+parser$add_argument('--feats', type='character')
 parser$add_argument('--peptable', type='character')
 parser$add_argument('--sampletable', type='character', default=FALSE)
 parser$add_argument('--normtable', type='character', default=FALSE)
@@ -26,7 +27,7 @@ feattype = opt$feattype
 peptable = opt$peptable
 conflvl = opt$conflvl
 sampletable = opt$sampletable
-feats = read.table("feats", header=T, sep="\t", comment.char = "", quote = "")
+feats = read.table(opt$feats, header=T, sep="\t", comment.char = "", quote = "")
 
 featcol = list(peptides='Peptide.sequence', proteins='Protein.ID', genes='Gene.Name', ensg='Gene.ID')[[feattype]]
 
